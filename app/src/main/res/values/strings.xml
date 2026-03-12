@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Admin</string>
+    <string name="admin_description">Device Administrator for managing device security policies</string>
+    <string name="admin_label">Device Admin Manager</string>
+    <string name="activate_admin">Activate Device Admin</string>
+    <string name="deactivate_admin">Deactivate Device Admin</string>
+    <string name="admin_status">Admin Status:</string>
+    <string name="admin_active">Active</string>
+    <string name="admin_inactive">Inactive</string>
+    <string name="lock_device">Lock Device</string>
+    <string name="wipe_data">Wipe Data</string>
+    <string name="admin_enabled">Device admin enabled</string>
+    <string name="admin_disabled">Device admin disabled</string>
+</resources>
